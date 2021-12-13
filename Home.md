@@ -1,6 +1,6 @@
 Welcome to the I-walk-backend wiki!
 
-<img src="https://github.com/duodecimo/I-walk-backend/blob/main/docs/assets/img/I-Walk01.png" width="30%" height="30%">
+<img src="https://github.com/duodecimo/I-walk-backend/blob/main/docs/assets/img/I-Walk01.png" width="10%" height="10%">
 
 ***
 
