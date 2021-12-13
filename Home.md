@@ -1,6 +1,6 @@
 Welcome to the I-walk-backend wiki!
 
-![I-Walk](https://www.autodraw.com/share/GA8JQEJ7J1H0)
+![I-Walk](I-walk-backend/docs/assets/img/I-Walk01.png)
 
 
 ***
